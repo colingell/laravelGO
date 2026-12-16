@@ -19,3 +19,10 @@
 /storage/framework/air
 /storage/framework/air-queue
 Thumbs.db
+/test-app/storage/*.sqlite*
+/test-app/storage/logs/*
+!/test-app/storage/logs/.gitignore
+/test-app/storage/framework/sessions/*
+!/test-app/storage/framework/sessions/.gitignore
+/test-app/storage/app/*
+!/test-app/storage/app/.gitignore
